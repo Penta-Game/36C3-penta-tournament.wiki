@@ -1,0 +1,1 @@
+All vars are saved in the Environment table.
